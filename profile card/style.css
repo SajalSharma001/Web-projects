@@ -1,0 +1,76 @@
+body {
+    font-family: "Georgia", serif;
+    background-color: #e3e9e6;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+
+}
+
+.profile-card {
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow: 10px 5px 5px rgb(143, 195, 81);
+
+    .profile-img {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        object-fit: cover;
+        filter: url("file.svg#filter-element-id");
+
+    }
+
+    h2 {
+        color: #222;
+        margin-bottom: 5px;
+    }
+
+    .profesion {
+        color: #3985db;
+        font-weight: bold;
+
+    }
+
+    .description {
+        color: #666;
+        font-size: 14px;
+
+    }
+
+    .skills span {
+        display: inline-block;
+        background-color: #e9f1ff;
+        color: #2865a5;
+
+        padding: 7px 10px;
+        margin: 4px;
+        border-radius: 6px;
+        cursor: wait;
+        margin-top: 10px;
+
+    }
+
+    button {
+        background-color: #2563eb;
+        color: white;
+
+        border: none;
+        padding: 10px 25px;
+        border-radius: 7px;
+
+        cursor: pointer;
+        margin-top: 15px;
+    }
+
+    button:hover {
+        background-color: #1748b5;
+    }
