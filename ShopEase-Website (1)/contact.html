@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header"><a class="logo" href="index.html">Shop<span>Ease</span></a><button class="menu-toggle"
+            aria-label="Toggle navigation">☰</button>
+        <nav class="nav"><a href="index.html">Home</a><a href="products.html">Products</a><a
+                href="index.html#categories">Categories</a><a href="about.html">About Us</a><a class="active"
+                href="contact.html">Contact Us</a></nav>
+        <div class="header-actions"><a class="cart-link" href="products.html#cart">🛒 Cart <b
+                    id="cart-count">0</b></a><button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        </div>
+    </header>
+    <main class="page-main">
+        <section class="page-intro">
+            <p class="eyebrow">WE’RE HERE TO HELP</p>
+            <h1>Let’s talk.</h1>
+            <p>Have a question or suggestion? Send us a message.</p>
+        </section>
+        <section class="contact-layout">
+            <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-row"><label>Full Name<input name="name" type="text" placeholder="Your name"
+                            required></label><label>Email Address<input name="email" type="email"
+                            placeholder="you@example.com" required></label></div>
+                <div class="form-row"><label>Phone Number<input name="phone" type="tel" placeholder="Your phone number"
+                            required></label><label>Subject<input name="subject" type="text"
+                            placeholder="How can we help?" required></label></div><label>Message<textarea name="message"
+                        rows="5" placeholder="Write your message..." required></textarea></label>
+                <p id="form-message" class="form-message" role="status"></p>
+                <div class="form-buttons"><button class="btn" type="submit">Submit message →</button><button
+                        class="btn btn-outline" type="reset">Reset</button></div>
+            </form>
+            <aside class="contact-info">
+                <div>
+                    <p class="eyebrow">CONTACT DETAILS</p>
+                    <h2>Say hello.</h2>
+                    <p>These are sample details for the ShopEase mini project.</p>
+                </div>
+                <div class="contact-detail"><span>📍</span>
+                    <div><b>Address</b>
+                        <p>ShopEase Demo Store, Jammu, India</p>
+                    </div>
+                </div>
+                <div class="contact-detail"><span>✉️</span>
+                    <div><b>Email</b>
+                        <p>hello@shopease.example</p>
+                    </div>
+                </div>
+                <div class="contact-detail"><span>☎️</span>
+                    <div><b>Phone</b>
+                        <p>+91 00000 00000</p>
+                    </div>
+                </div>
+            </aside>
+        </section>
+    </main>
+    <footer class="footer"><a class="logo" href="index.html">Shop<span>Ease</span></a>
+        <p>Shopping made a little easier.</p><small>© 2026 ShopEase. Mini project demo — no real transactions.</small>
+    </footer>
+</body>
+
+</html>

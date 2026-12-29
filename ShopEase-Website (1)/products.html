@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header"><a class="logo" href="index.html">Shop<span>Ease</span></a><button class="menu-toggle"
+            aria-label="Toggle navigation">☰</button>
+        <nav class="nav"><a href="index.html">Home</a><a class="active" href="products.html">Products</a><a
+                href="index.html#categories">Categories</a><a href="about.html">About Us</a><a
+                href="contact.html">Contact Us</a></nav>
+        <div class="header-actions"><a class="cart-link" href="#cart">🛒 Cart <b id="cart-count">0</b></a><button
+                class="theme-toggle" aria-label="Toggle dark mode">🌙</button></div>
+    </header>
+    <main class="page-main">
+        <section class="page-intro">
+            <p class="eyebrow">THE SHOP</p>
+            <h1>All the good stuff.</h1>
+            <p>Browse our collection and find something you’ll love.</p>
+        </section>
+        <section class="shop-layout">
+            <div class="shop-toolbar"><label class="search-box">⌕ <input id="product-search" type="search"
+                        placeholder="Search products..."></label>
+                <div class="filters"><button class="filter-btn active" data-category="All">All</button><button
+                        class="filter-btn" data-category="Electronics">Electronics</button><button class="filter-btn"
+                        data-category="Clothing">Clothing</button><button class="filter-btn"
+                        data-category="Accessories">Accessories</button></div>
+            </div>
+            <div class="product-grid" id="all-products"></div>
+            <p class="empty-state" id="empty-state" hidden>No products found. Try another search.</p>
+        </section>
+        <section class="cart-section" id="cart">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR PICKS</p>
+                    <h2>Shopping cart</h2>
+                </div><button id="clear-cart" class="btn btn-outline btn-small">Clear cart</button>
+            </div>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="cart-total"><span>Total</span><strong id="cart-total">₹0</strong></div>
+            <p class="cart-note">Demo cart only. Checkout and real payments are not enabled.</p>
+        </section>
+    </main>
+    <div class="modal" id="product-modal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-card" role="dialog" aria-modal="true"><button class="modal-close" data-close-modal
+                aria-label="Close">×</button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+    <footer class="footer"><a class="logo" href="index.html">Shop<span>Ease</span></a>
+        <p>Shopping made a little easier.</p><small>© 2026 ShopEase. Mini project demo — no real transactions.</small>
+    </footer>
+</body>
+
+</html>
