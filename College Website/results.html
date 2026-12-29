@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1200" />
+    <title>GCET Jammu | My Results</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="portal-topbar">
+      <div class="portal-topbar-left">
+        <button type="button" id="portalMenuToggle" class="portal-menu-toggle" aria-label="Toggle Sidebar">&#9776;</button>
+        <img src="https://gcetj.ac.in/logo.jpg" alt="GCET Jammu Logo" />
+        <div>
+          <div class="portal-brand-title">GCET Jammu</div>
+          <div class="portal-brand-sub">Student Portal</div>
+        </div>
+      </div>
+
+      <div class="portal-topbar-right">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn">Dark Mode</button>
+        <div class="portal-user-pill">
+          <img id="topbarAvatar" src="" alt="Student Avatar" />
+          <div class="portal-user-meta">
+            <div id="topbarStudentName">Student Name</div>
+            <small id="topbarStudentRoll">Roll No.</small>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="portal-shell">
+      <aside class="portal-sidebar" id="portalSidebar">
+        <a href="student-portal.html" class="sidebar-link">Dashboard</a>
+        <a href="profile.html" class="sidebar-link">My Profile</a>
+        <a href="courses.html" class="sidebar-link">My Courses</a>
+        <a href="courses.html#marks-calculator" class="sidebar-link">My Marks</a>
+        <a href="results.html" class="sidebar-link active">My Results</a>
+        <a href="student-portal.html#recent-notices" class="sidebar-link">Notice Board</a>
+        <a href="index.html" class="sidebar-link">College Website</a>
+        <button type="button" id="logoutBtn" class="sidebar-link" style="color: #DC2626;">Logout</button>
+      </aside>
+
+      <main class="portal-main">
+        <div class="portal-header-row">
+          <div>
+            <h2>Semester Results</h2>
+            <p class="portal-subtitle">Semester-wise SGPA, percentage, and cumulative CGPA summary.</p>
+          </div>
+        </div>
+
+        <div id="semesterResultsContainer"></div>
+
+        <section class="card" style="margin-top: 22px;">
+          <h3 style="margin-bottom: 14px;">CGPA Summary</h3>
+          <table class="info-table">
+            <tbody>
+              <tr><td>Total Semesters</td><td id="resTotalSemesters">3</td></tr>
+              <tr><td>Current CGPA</td><td id="resCurrentCgpa" style="color: var(--primary-teal); font-weight: 700;">-</td></tr>
+              <tr><td>Overall Percentage</td><td id="resOverallPercent">-</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <div id="resultDetailsBox" class="extra-college-info hidden" style="margin-top: 18px;"></div>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/portal.js"></script>
+  </body>
+</html>

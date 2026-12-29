@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Complete Website Development and Technical Learning Guide</title>
+    <style>
+      :root {
+        --navy: #142B4A;
+        --teal: #087F8C;
+        --light-blue: #EAF2F8;
+        --text: #253247;
+        --muted: #64748B;
+        --border: #E2E8F0;
+      }
+      * { box-sizing: border-box; }
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: var(--text);
+        line-height: 1.65;
+        margin: 0;
+        background: #F7F9FC;
+      }
+      .toolbar {
+        position: sticky;
+        top: 0;
+        background: var(--navy);
+        color: #fff;
+        padding: 12px 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 50;
+      }
+      .print-btn {
+        background: var(--teal);
+        color: #fff;
+        border: none;
+        padding: 9px 18px;
+        border-radius: 6px;
+        font-weight: 600;
+        cursor: pointer;
+        font-size: 14px;
+      }
+      .doc-container {
+        max-width: 920px;
+        margin: 28px auto;
+        background: #fff;
+        padding: 48px 54px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+      }
+      .cover {
+        border-bottom: 3px solid var(--teal);
+        padding-bottom: 24px;
+        margin-bottom: 28px;
+      }
+      .cover h1 {
+        font-family: Georgia, serif;
+        color: var(--navy);
+        font-size: 32px;
+        margin: 0 0 8px;
+      }
+      .cover p { color: var(--muted); margin: 4px 0; }
+      h2 {
+        color: var(--navy);
+        font-family: Georgia, serif;
+        border-left: 4px solid var(--teal);
+        padding-left: 12px;
+        margin-top: 34px;
+        page-break-after: avoid;
+      }
+      h3 { color: var(--teal); margin-top: 20px; page-break-after: avoid; }
+      pre, code {
+        font-family: Consolas, "Courier New", monospace;
+        font-size: 13px;
+      }
+      pre {
+        background: #0F172A;
+        color: #E2E8F0;
+        padding: 14px 16px;
+        border-radius: 6px;
+        overflow-x: auto;
+        page-break-inside: avoid;
+      }
+      code {
+        background: var(--light-blue);
+        color: var(--navy);
+        padding: 2px 5px;
+        border-radius: 4px;
+      }
+      pre code { background: none; color: inherit; padding: 0; }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 14px 0 20px;
+        font-size: 13.5px;
+        page-break-inside: avoid;
+      }
+      th, td {
+        border: 1px solid var(--border);
+        padding: 9px 12px;
+        text-align: left;
+      }
+      th { background: var(--light-blue); color: var(--navy); }
+      .note {
+        background: var(--light-blue);
+        border-left: 4px solid var(--teal);
+        padding: 12px 16px;
+        border-radius: 4px;
+        margin: 14px 0;
+      }
+      @media print {
+        body { background: #fff; }
+        .no-print { display: none !important; }
+        .doc-container {
+          margin: 0;
+          padding: 0;
+          border: none;
+          max-width: 100%;
+        }
+        h2 { page-break-before: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar no-print">
+      <span><strong>GCET Jammu</strong> &mdash; Complete Technical &amp; Learning Guide</span>
+      <button type="button" class="print-btn" onclick="window.print()">
+        Save / Print as PDF (Ctrl+P)
+      </button>
+    </div>
+
+    <div class="doc-container">
+      <div class="cover">
+        <h1>Complete Website Development and Technical Learning Guide</h1>
+        <p><strong>Project:</strong> Government College of Engineering &amp; Technology (GCET), Jammu</p>
+        <p><strong>Stack:</strong> HTML5 &bull; CSS3 &bull; Vanilla JavaScript &bull; PHP (MySQLi) &bull; MySQL</p>
+      </div>
+
+      <h2>Part 1: Understanding Your Project</h2>
+      <p>Your website has two connected parts: (1) a <strong>Public College Website</strong> with an overlaid hero slider, programmes, faculty, gallery, and a PHP+MySQL Admission system, and (2) a <strong>Student Portal</strong> using JavaScript (<code>sessionStorage</code> &amp; <code>localStorage</code>) for login, dashboard KPIs, editable profile/photo, courses, marks calculator, and results.</p>
+      <div class="note">
+        <strong>Implemented vs. Example:</strong> The Admission Form (<code>process_admission.php</code>) and Admin CRUD (<code>admin_admissions.php</code>) are connected to MySQL (<code>college_db</code>). The Student Login &amp; Portal currently run as a client-side JavaScript demonstration.
+      </div>
+      <pre><code>College Website/
+├── index.html, about.html, faculty.html, students.html, gallery.html, admission.html, contact.html
+├── login.html, student-portal.html, profile.html, courses.html, results.html
+├── process_admission.php, admin_admissions.php, database.sql, .gitignore
+├── config/ (db.php, db.example.php)
+├── css/style.css
+├── js/ (script.js, login.js, portal.js, validation.js, calculator.js)
+└── images/ (faculty1.svg ... faculty6.svg)</code></pre>
+
+      <h2>Part 2: Complete HTML Guide</h2>
+      <table>
+        <thead><tr><th>Tag / Attribute</th><th>Purpose &amp; Behaviour</th><th>Where Used</th></tr></thead>
+        <tbody>
+          <tr><td><code>&lt;html&gt;, &lt;head&gt;, &lt;body&gt;</code></td><td>Root document, metadata/links, and visible content</td><td>All 14 pages</td></tr>
+          <tr><td><code>&lt;meta name="viewport" content="width=1200"&gt;</code></td><td>Forces mobile devices to render the full desktop layout</td><td>All pages</td></tr>
+          <tr><td><code>&lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;footer&gt;</code></td><td>Semantic page regions for branding, navigation, main content, footer</td><td>All public &amp; PHP pages</td></tr>
+          <tr><td><code>&lt;section&gt;, &lt;article&gt;, &lt;aside&gt;</code></td><td>Thematic sections, self-contained cards, and portal sidebar</td><td><code>index.html</code>, <code>faculty.html</code>, portal</td></tr>
+          <tr><td><code>&lt;table&gt;, &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;</code></td><td>Structured rows (<code>&lt;tr&gt;</code>), headers (<code>&lt;th&gt;</code>), cells (<code>&lt;td&gt;</code>)</td><td><code>courses.html</code>, <code>profile.html</code>, <code>admin_admissions.php</code></td></tr>
+          <tr><td><code>&lt;form&gt;, &lt;input&gt;, &lt;select&gt;, &lt;textarea&gt;</code></td><td>Collects user input and submits via <code>POST</code> or JS</td><td><code>admission.html</code>, <code>login.html</code>, <code>profile.html</code></td></tr>
+          <tr><td><code>class</code> vs <code>id</code></td><td><code>class</code> styles groups (<code>.card</code>); <code>id</code> targets one element in JS (<code>#loginBtn</code>)</td><td>Everywhere</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Part 3: Complete CSS Guide</h2>
+      <ul>
+        <li><strong>CSS Variables (<code>:root</code>)</strong>: Stores <code>--primary-navy: #142B4A</code> and <code>--primary-teal: #087F8C</code>; <code>body.dark-mode</code> swaps them for dark backgrounds.</li>
+        <li><strong>Box Model</strong>: Content &rarr; Padding &rarr; Border &rarr; Margin. <code>box-sizing: border-box</code> keeps widths predictable.</li>
+        <li><strong>Flexbox &amp; Grid</strong>: Flexbox (<code>display: flex</code>) aligns 1D bars (<code>.hero-topbar-inner</code>, <code>.portal-shell</code>); Grid (<code>display: grid</code>) creates multi-column cards (<code>.features-grid</code>, <code>.kpi-grid</code>).</li>
+        <li><strong>Positioning</strong>: <code>relative</code> on <code>.hero-slider</code> anchors <code>absolute</code> elements (<code>.hero-topbar</code>, <code>.hero-wave</code>, arrows); <code>sticky</code> pins <code>.portal-topbar</code>; <code>fixed</code> pins <code>.lightbox-modal</code>.</li>
+      </ul>
+
+      <h2>Part 4: How Website Designs Are Built</h2>
+      <p>Every major UI block in your project combines clean semantic HTML with focused CSS:</p>
+      <ul>
+        <li><strong>Hero Slider</strong>: Full-bleed background image + dark left gradient overlay + serif display heading + pill button + bottom SVG wave.</li>
+        <li><strong>Cards &amp; KPIs</strong>: White card surface + <code>1px solid #E2E8F0</code> border + <code>border-radius: 10px</code> + subtle shadow + hover lift.</li>
+        <li><strong>Portal Layout</strong>: <code>64px</code> sticky topbar + <code>240px</code> sidebar + flexible <code>.portal-main</code> content area.</li>
+        <li><strong>Login Card</strong>: Centered flex container over blurred campus background (<code>backdrop-filter: blur(4px)</code>).</li>
+      </ul>
+
+      <h2>Part 5: Complete JavaScript Guide</h2>
+      <ul>
+        <li><strong>Variables &amp; Data</strong>: <code>const</code> for fixed references and the <code>students</code> array of objects; <code>let</code> for changing counters/totals.</li>
+        <li><strong>DOM Manipulation</strong>: <code>getElementById()</code>, <code>querySelector()</code>, <code>querySelectorAll()</code>, <code>textContent</code>, <code>innerHTML</code>, and <code>classList.toggle()</code>.</li>
+        <li><strong>Events</strong>: <code>addEventListener</code> for <code>click</code> (login, logout, slider, gallery), <code>submit</code> (admission &amp; calculator), <code>change</code> (semester select, photo upload), and <code>mouseover</code>.</li>
+        <li><strong>Storage</strong>: <code>sessionStorage</code> holds <code>loggedInStudent</code> for the active tab; <code>localStorage</code> persists Dark Mode (<code>gcetTheme</code>) and profile edits + uploaded photo (<code>profileOverrides_&lt;roll&gt;</code>).</li>
+      </ul>
+
+      <h2>Part 6 &amp; 7: PHP Backend &amp; MySQL Database</h2>
+      <p>Your PHP files (<code>process_admission.php</code> and <code>admin_admissions.php</code>) include <code>config/db.php</code> using <code>require_once</code> to connect to MySQL (<code>college_db</code>).</p>
+      <ul>
+        <li><strong>Validation &amp; XSS Protection</strong>: Checks empty fields, <code>filter_var($email, FILTER_VALIDATE_EMAIL)</code>, 10-digit mobile regex, and sanitizes all HTML output with <code>htmlspecialchars(..., ENT_QUOTES, 'UTF-8')</code>.</li>
+        <li><strong>Database Tables (<code>database.sql</code>)</strong>: <code>admissions</code> (student applications) and <code>student_records</code> (roll number, subject code/name, internal/external/total marks, CGPA, attendance).</li>
+      </ul>
+
+      <h2>Part 8: Connecting HTML, PHP, and SQL</h2>
+      <pre><code>$stmt = $conn-&gt;prepare('INSERT INTO admissions (student_name, roll_number, email, mobile, course, gender) VALUES (?, ?, ?, ?, ?, ?)');
+$stmt-&gt;bind_param('ssssss', $raw_name, $raw_roll, $raw_email, $raw_mobile, $raw_course, $raw_gender);
+$stmt-&gt;execute();</code></pre>
+      <p>Prepared statements prevent SQL Injection by separating SQL syntax from user input. For production logins, always hash passwords with <code>password_hash()</code> and verify with <code>password_verify()</code> using PHP <code>$_SESSION</code>.</p>
+
+      <h2>Part 9 &amp; 10: Workflow &amp; Building Features Yourself</h2>
+      <p>Follow a 4-step pattern for every feature: (1) Write semantic HTML structure, (2) Style layout with Flexbox/Grid and Box Model, (3) Add interactivity/validation with JS events, and (4) Connect forms/tables to PHP prepared statements and MySQL.</p>
+
+      <h2>Part 11: Debugging &amp; Common Errors</h2>
+      <ul>
+        <li><strong>404 File Not Found</strong>: Check relative paths (<code>css/style.css</code>, <code>js/portal.js</code>) in DevTools &rarr; Network tab.</li>
+        <li><strong>PHP Code Shown as Text</strong>: Always open <code>.php</code> pages via XAMPP (<code>http://localhost/...</code>), never <code>file://</code>.</li>
+        <li><strong>Unknown Database</strong>: Import <code>database.sql</code> in <code>http://localhost/phpmyadmin</code>.</li>
+      </ul>
+
+      <h2>Part 12 &amp; 13: Exercises &amp; Viva Quick Revision</h2>
+      <ul>
+        <li><strong>Class vs ID</strong>: <code>class</code> is reusable; <code>id</code> is unique.</li>
+        <li><strong>localStorage vs sessionStorage</strong>: <code>localStorage</code> persists across restarts; <code>sessionStorage</code> clears when the tab closes or on Logout.</li>
+        <li><strong>Primary Key</strong>: Unique identifier for each row in a SQL table (<code>id AUTO_INCREMENT</code>).</li>
+        <li><strong>Prepared Statements</strong>: Parameterized SQL queries that block SQL Injection.</li>
+      </ul>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1200" />
+    <title>GCET Jammu | Student Portal Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="portal-topbar">
+      <div class="portal-topbar-left">
+        <button type="button" id="portalMenuToggle" class="portal-menu-toggle" aria-label="Toggle Sidebar">&#9776;</button>
+        <img src="https://gcetj.ac.in/logo.jpg" alt="GCET Jammu Logo" />
+        <div>
+          <div class="portal-brand-title">GCET Jammu</div>
+          <div class="portal-brand-sub">Student Portal</div>
+        </div>
+      </div>
+
+      <div class="portal-topbar-right">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn">Dark Mode</button>
+        <div class="portal-user-pill">
+          <img id="topbarAvatar" src="" alt="Student Avatar" />
+          <div class="portal-user-meta">
+            <div id="topbarStudentName">Student Name</div>
+            <small id="topbarStudentRoll">Roll No.</small>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="portal-shell">
+      <aside class="portal-sidebar" id="portalSidebar">
+        <a href="student-portal.html" class="sidebar-link active">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Dashboard
+        </a>
+        <a href="profile.html" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          My Profile
+        </a>
+        <a href="courses.html" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          My Courses
+        </a>
+        <a href="courses.html#marks-calculator" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          My Marks
+        </a>
+        <a href="results.html" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          My Results
+        </a>
+        <a href="#recent-notices" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          Notice Board
+        </a>
+        <a href="index.html" class="sidebar-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          College Website
+        </a>
+        <button type="button" id="logoutBtn" class="sidebar-link" style="color: #DC2626;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          Logout
+        </button>
+      </aside>
+
+      <main class="portal-main">
+        <div class="portal-header-row">
+          <div>
+            <h2 id="welcomeHeading">Welcome, Student</h2>
+            <p id="welcomeSubtext" class="portal-subtitle">Roll No: - | Branch: - | Semester: -</p>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-head">
+              <div class="kpi-label">Total Courses</div>
+              <span class="kpi-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </span>
+            </div>
+            <div class="kpi-value" id="kpiCourses">6</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-head">
+              <div class="kpi-label">Average Marks</div>
+              <span class="kpi-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              </span>
+            </div>
+            <div class="kpi-value" id="kpiAvgMarks">78.5%</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-head">
+              <div class="kpi-label">SGPA</div>
+              <span class="kpi-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </span>
+            </div>
+            <div class="kpi-value" id="kpiSgpa">8.2</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-head">
+              <div class="kpi-label">Attendance</div>
+              <span class="kpi-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+            </div>
+            <div class="kpi-value" id="kpiAttendance">92%</div>
+          </div>
+        </div>
+
+        <div class="cards-grid-2">
+          <section class="card">
+            <h3 style="margin-bottom: 14px;">Personal Information</h3>
+            <table class="info-table">
+              <tbody>
+                <tr><td>Name</td><td id="dashName">-</td></tr>
+                <tr><td>Roll No.</td><td id="dashRoll">-</td></tr>
+                <tr><td>Branch</td><td id="dashBranch">-</td></tr>
+                <tr><td>Semester</td><td id="dashSemester">-</td></tr>
+                <tr><td>Email</td><td id="dashEmail">-</td></tr>
+                <tr><td>Phone</td><td id="dashPhone">-</td></tr>
+              </tbody>
+            </table>
+            <div style="margin-top: 16px;">
+              <a href="profile.html" class="btn btn-primary">View Full Profile</a>
+            </div>
+          </section>
+
+          <section id="recent-notices" class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+              <h3>Recent Notices</h3>
+              <a href="https://gcetj.ac.in" target="_blank" rel="noopener" class="notice-link">View All &rarr;</a>
+            </div>
+            <div class="notice-list">
+              <div class="notice-item">
+                <div>
+                  <strong>Mid Term Examination Schedule</strong>
+                  <span class="notice-date">10 Sep 2026 &bull; Examination Cell</span>
+                </div>
+              </div>
+              <div class="notice-item">
+                <div>
+                  <strong>Project Submission Guidelines</strong>
+                  <span class="notice-date">05 Sep 2026 &bull; CSE Department</span>
+                </div>
+              </div>
+              <div class="notice-item">
+                <div>
+                  <strong>Holiday Notice</strong>
+                  <span class="notice-date">01 Sep 2026 &bull; Administration</span>
+                </div>
+              </div>
+              <div class="notice-item">
+                <div>
+                  <strong>Placement Drive Registration</strong>
+                  <span class="notice-date">28 Aug 2026 &bull; Training &amp; Placement</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/portal.js"></script>
+  </body>
+</html>

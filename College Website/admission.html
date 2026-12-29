@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1200" />
+    <title>GCET Jammu | Admission</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-box">
+          <img src="https://gcetj.ac.in/logo.jpg" alt="GCET Jammu Logo" class="brand-logo" />
+          <div class="brand-text">
+            <h1>Govt. College of Engineering and Technology, Jammu</h1>
+            <p>(Autonomous College) &bull; Chak Bhalwal, Jammu, J&amp;K - 181122</p>
+          </div>
+        </a>
+        <div class="header-actions">
+          <button type="button" id="themeToggleBtn" class="theme-toggle-btn">Dark Mode</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="main-nav">
+      <div class="nav-inner">
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn">Menu</button>
+        <ul class="nav-links" id="mainNavLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#academics">Academics</a></li>
+          <li><a href="admission.html" class="active">Admissions</a></li>
+          <li class="dropdown">
+            <a href="students.html" class="dropdown-toggle">Students &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="students.html">Student Information</a></li>
+              <li><a href="login.html">Student Portal</a></li>
+              <li><a href="admission.html">Admission Form</a></li>
+            </ul>
+          </li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="login.html" class="nav-login-btn">Student Login</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="page-section container">
+        <div class="section-header">
+          <h2>Student Admission Form</h2>
+          <p>Fill in the following details to submit your student admission information.</p>
+        </div>
+
+        <div class="form-card">
+          <div id="admissionFormStatus" class="alert hidden"></div>
+
+          <form id="admissionForm" action="process_admission.php" method="POST" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-control"
+                placeholder="Enter your full name"
+              />
+              <span class="field-error" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="roll_number">Roll Number *</label>
+              <input
+                type="text"
+                id="roll_number"
+                name="roll_number"
+                class="form-control"
+                placeholder="Enter your roll number (e.g. CS101)"
+              />
+              <span class="field-error" id="rollError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control"
+                placeholder="Enter your email"
+              />
+              <span class="field-error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="dob">Date of Birth *</label>
+              <input type="date" id="dob" name="dob" class="form-control" />
+              <span class="field-error" id="dobError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="mobile">Mobile Number (10 digits) *</label>
+              <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                class="form-control"
+                placeholder="Enter 10-digit mobile number"
+              />
+              <span class="field-error" id="mobileError"></span>
+            </div>
+
+            <div class="form-group">
+              <label>Gender *</label>
+              <div class="radio-group">
+                <label><input type="radio" name="gender" value="male" /> Male</label>
+                <label><input type="radio" name="gender" value="female" /> Female</label>
+                <label><input type="radio" name="gender" value="other" /> Other</label>
+              </div>
+              <span class="field-error" id="genderError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="course">Course *</label>
+              <select id="course" name="course" class="form-control">
+                <option value="">Select your course</option>
+                <option value="cse">Computer Science &amp; Engineering</option>
+                <option value="ece">Electronics &amp; Communication Engineering</option>
+                <option value="civil">Civil Engineering</option>
+                <option value="mechanical">Mechanical Engineering</option>
+                <option value="electrical">Electrical Engineering</option>
+              </select>
+              <span class="field-error" id="courseError"></span>
+            </div>
+
+            <div class="form-group">
+              <label>Hobbies</label>
+              <div class="checkbox-group">
+                <label><input type="checkbox" name="hobby" value="reading" /> Reading</label>
+                <label><input type="checkbox" name="hobby" value="sports" /> Sports</label>
+                <label><input type="checkbox" name="hobby" value="coding" /> Coding</label>
+                <label><input type="checkbox" name="hobby" value="music" /> Music</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Address *</label>
+              <textarea
+                id="address"
+                name="address"
+                rows="4"
+                class="form-control"
+                placeholder="Enter your complete address"
+              ></textarea>
+              <span class="field-error" id="addressError"></span>
+            </div>
+
+            <label class="declaration">
+              <input type="checkbox" id="declaration" name="declaration" />
+              I confirm that the information provided is correct.
+            </label>
+            <span class="field-error" id="declarationError" style="margin-top: -12px; margin-bottom: 14px;"></span>
+
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-primary">Submit Application</button>
+              <button type="reset" id="resetAdmissionBtn" class="btn btn-secondary">Reset</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to Top">&uarr;</button>
+
+    <footer class="site-footer">
+      <div class="footer-bottom">
+        &copy; 2026 Government College of Engineering &amp; Technology, Jammu. All Rights Reserved.
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/validation.js"></script>
+  </body>
+</html>

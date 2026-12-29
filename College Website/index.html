@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1200" />
+    <title>GCET Jammu | Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Full-Screen Hero Slider with Overlaid Glassmorphic Navbar (Matches Reference) -->
+    <section
+      id="heroSlider"
+      class="hero-slider"
+      style="background-image: url('https://gcetj.ac.in/photos/college-building/adm.jpg');"
+    >
+      <div class="hero-slider-overlay"></div>
+
+      <!-- Overlaid Top Navigation Bar -->
+      <header class="hero-topbar">
+        <div class="hero-topbar-inner">
+          <a href="index.html" class="hero-brand">
+            <img src="https://gcetj.ac.in/logo.jpg" alt="GCET Jammu Logo" />
+            <span class="hero-brand-divider"></span>
+            <div>
+              <div class="hero-brand-title">GCET Jammu</div>
+              <div class="hero-brand-sub">Government College of Engineering and Technology</div>
+            </div>
+          </a>
+
+          <nav aria-label="Main Navigation">
+            <ul class="hero-nav-links">
+              <li><a href="index.html" class="active">Home</a></li>
+              <li class="dropdown">
+                <a href="about.html" class="dropdown-toggle">About &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="about.html">About GCET</a></li>
+                  <li><a href="#about-college">Vision &amp; Mission</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="#academics" class="dropdown-toggle">Academics &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="#academics">Engineering Branches</a></li>
+                  <li><a href="faculty.html">Faculty Directory</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="admission.html" class="dropdown-toggle">Admissions &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="admission.html">Student Admission Form</a></li>
+                  <li><a href="contact.html">Admission Enquiry</a></li>
+                </ul>
+              </li>
+              <li class="dropdown">
+                <a href="students.html" class="dropdown-toggle">Students &#9662;</a>
+                <ul class="dropdown-menu">
+                  <li><a href="students.html">Student Information</a></li>
+                  <li><a href="login.html">Student Portal</a></li>
+                  <li><a href="admission.html">Admission Form</a></li>
+                </ul>
+              </li>
+              <li><a href="faculty.html">Faculty</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="hero-topbar-actions">
+            <button type="button" id="heroSearchToggle" class="hero-icon-btn" aria-label="Search">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+            <button type="button" id="themeToggleBtn" class="hero-icon-btn" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+            <a href="login.html" class="hero-login-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              Student Login
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero Content -->
+      <div class="hero-slider-content">
+        <div class="hero-eyebrow">
+          <span>WELCOME TO</span>
+          <span class="hero-eyebrow-line"></span>
+        </div>
+        <h1 id="heroSlideTitle" class="hero-display-title">
+          GCET <span>Jammu</span>
+        </h1>
+        <p id="heroSlideMotto" class="hero-motto">LEARN &bull; INNOVATE &bull; EXCEL</p>
+        <a href="#about-college" class="hero-explore-pill">Explore More &rarr;</a>
+      </div>
+
+      <!-- Slider Controls -->
+      <button type="button" id="heroPrevBtn" class="hero-arrow hero-arrow-prev" aria-label="Previous Slide">&lsaquo;</button>
+      <button type="button" id="heroNextBtn" class="hero-arrow hero-arrow-next" aria-label="Next Slide">&rsaquo;</button>
+
+      <div class="hero-dots" id="heroDots">
+        <button type="button" class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button type="button" class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button type="button" class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+      </div>
+
+      <!-- Sweeping Bottom Wave -->
+      <div class="hero-wave">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,25 C360,95 1020,5 1440,55 L1440,90 L0,90 Z" fill="#087F8C" opacity="0.22"></path>
+          <path d="M0,45 C420,98 980,18 1440,70 L1440,90 L0,90 Z" fill="#F7F9FC"></path>
+        </svg>
+      </div>
+    </section>
+
+    <main>
+      <!-- 4 Highlight Feature Cards -->
+      <section class="page-section container" style="padding-top: 28px;">
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3>Quality Education</h3>
+            <p>For a Brighter Future</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Experienced Faculty</h3>
+            <p>Guidance and Support</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22v-4h6v4"/></svg>
+            </div>
+            <h3>Modern Infrastructure</h3>
+            <p>For Holistic Development</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+            </div>
+            <h3>Research &amp; Innovation</h3>
+            <p>Building Real Solutions</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About the College -->
+      <section id="about-college" class="page-section container">
+        <div class="about-home">
+          <div>
+            <h2>About GCET Jammu</h2>
+            <p>
+              Government College of Engineering &amp; Technology, Jammu provides
+              students with a strong academic environment focused on technical
+              learning, practical engineering skills, and research.
+            </p>
+            <p>
+              Located at Chak Bhalwal, Jammu, the institute prepares future
+              engineers through modern laboratories, experienced faculty, and
+              industry-aligned programmes.
+            </p>
+
+            <div class="form-buttons">
+              <button type="button" id="toggleCollegeInfoBtn" class="btn btn-primary">
+                Show More Info
+              </button>
+              <a href="about.html" class="btn btn-secondary">Read More</a>
+            </div>
+
+            <div id="extraCollegeInfo" class="extra-college-info hidden">
+              GCET Jammu offers B.E./B.Tech and M.Tech programmes with a
+              central library, dedicated computing centres, seminar halls, and
+              an active Training &amp; Placement Cell.
+            </div>
+          </div>
+
+          <img
+            src="https://jkalerts.com/wp-content/uploads//2016/08/GCET-JAMMU.jpg"
+            alt="GCET Jammu Campus"
+          />
+        </div>
+      </section>
+
+      <!-- Academic Programmes -->
+      <section id="academics" class="page-section container">
+        <div class="section-header">
+          <h2>Academic Programmes</h2>
+          <p>Engineering and applied science departments at GCET Jammu.</p>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="card">
+            <h3>Computer Science &amp; Engineering</h3>
+            <p>Algorithms, operating systems, databases, web technologies, and software engineering.</p>
+          </article>
+          <article class="card">
+            <h3>Electronics &amp; Communication</h3>
+            <p>Embedded systems, VLSI design, signal processing, and communication networks.</p>
+          </article>
+          <article class="card">
+            <h3>Mechanical Engineering</h3>
+            <p>Thermodynamics, CAD/CAM, manufacturing systems, and design engineering.</p>
+          </article>
+          <article class="card">
+            <h3>Civil Engineering</h3>
+            <p>Structural analysis, geotechnical engineering, and infrastructure design.</p>
+          </article>
+          <article class="card">
+            <h3>Electrical Engineering</h3>
+            <p>Power systems, control engineering, electrical machines, and smart grids.</p>
+          </article>
+          <article class="card">
+            <h3>Applied Sciences &amp; Humanities</h3>
+            <p>Applied Physics, Chemistry, Mathematics, and professional communication.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Notices & Facilities -->
+      <section class="page-section container">
+        <div class="cards-grid-2">
+          <div class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+              <h3>Latest Notices</h3>
+              <a href="https://gcetj.ac.in" target="_blank" rel="noopener" class="notice-link">
+                Official Website &rarr;
+              </a>
+            </div>
+            <div class="notice-list">
+              <div class="notice-item">
+                <div>
+                  <strong>Official Notifications &amp; Circulars</strong>
+                  <span class="notice-date">Live updates from gcetj.ac.in</span>
+                </div>
+                <a href="https://gcetj.ac.in" target="_blank" rel="noopener" class="notice-link">View &rarr;</a>
+              </div>
+              <div class="notice-item">
+                <div>
+                  <strong>Mid-Term Examination Schedule</strong>
+                  <span class="notice-date">10 Sep 2026 &bull; Academic Cell</span>
+                </div>
+                <a href="login.html" class="notice-link">Portal &rarr;</a>
+              </div>
+              <div class="notice-item">
+                <div>
+                  <strong>B.E. Admission Form</strong>
+                  <span class="notice-date">Admissions &bull; Online Submission</span>
+                </div>
+                <a href="admission.html" class="notice-link">Apply &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom: 14px;">Campus Facilities</h3>
+            <div class="notice-list">
+              <div class="notice-item">
+                <div>
+                  <strong>Central Library</strong>
+                  <span class="notice-date">Technical books, journals, and digital study resources</span>
+                </div>
+              </div>
+              <div class="notice-item">
+                <div>
+                  <strong>Engineering Laboratories</strong>
+                  <span class="notice-date">Dedicated computing and hardware labs for every branch</span>
+                </div>
+              </div>
+              <div class="notice-item">
+                <div>
+                  <strong>Training &amp; Placement Cell</strong>
+                  <span class="notice-date">Internships, technical workshops, and campus recruitment</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Campus Gallery Preview -->
+      <section class="page-section container">
+        <div class="section-header">
+          <h2>Campus Gallery</h2>
+          <p>Click any photograph to view it larger.</p>
+        </div>
+
+        <div class="campus-grid">
+          <div class="gallery-item" data-caption="GCET Jammu Administrative Building">
+            <img
+              src="https://gcetj.ac.in/photos/college-building/adm.jpg"
+              alt="GCET Jammu Administrative Building"
+            />
+            <div class="gallery-caption">Administrative Building</div>
+          </div>
+          <div class="gallery-item" data-caption="GCET Jammu Main Campus">
+            <img
+              src="https://jkalerts.com/wp-content/uploads//2016/08/GCET-JAMMU.jpg"
+              alt="GCET Jammu Main Campus"
+            />
+            <div class="gallery-caption">Main Campus View</div>
+          </div>
+          <div class="gallery-item" data-caption="GCET Jammu Academic Block">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCpf-FoOV3LHU15hZ_zsBLK-cZhD39T379GO1yoU3CLA&s=10"
+              alt="GCET Jammu Academic Block"
+            />
+            <div class="gallery-caption">Academic Block</div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 24px;">
+          <a href="gallery.html" class="btn btn-primary">View Full Gallery</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox-modal hidden" role="dialog" aria-modal="true">
+      <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt="Expanded gallery view" />
+        <div class="lightbox-footer">
+          <span id="lightboxCaption"></span>
+          <button type="button" id="closeLightboxBtn" class="btn btn-primary">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to Top">&uarr;</button>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h4>Government College of Engineering &amp; Technology, Jammu</h4>
+          <p>Autonomous College &bull; Chak Bhalwal, Jammu, J&amp;K - 181122</p>
+          <p>Official Portal: <a href="https://gcetj.ac.in" target="_blank" rel="noopener">https://gcetj.ac.in</a></p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About GCET</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="admission.html">Admissions</a></li>
+            <li><a href="login.html">Student Login</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Campus Time</h4>
+          <p id="liveDateTime" style="color: #E2E8F0; font-weight: 500;">Loading...</p>
+          <p>Monday &ndash; Saturday, 9:00 AM &ndash; 4:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Government College of Engineering &amp; Technology, Jammu. All Rights Reserved.
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

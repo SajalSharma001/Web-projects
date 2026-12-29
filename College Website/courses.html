@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1200" />
+    <title>GCET Jammu | My Courses &amp; Marks</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="portal-topbar">
+      <div class="portal-topbar-left">
+        <button type="button" id="portalMenuToggle" class="portal-menu-toggle" aria-label="Toggle Sidebar">&#9776;</button>
+        <img src="https://gcetj.ac.in/logo.jpg" alt="GCET Jammu Logo" />
+        <div>
+          <div class="portal-brand-title">GCET Jammu</div>
+          <div class="portal-brand-sub">Student Portal</div>
+        </div>
+      </div>
+
+      <div class="portal-topbar-right">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn">Dark Mode</button>
+        <div class="portal-user-pill">
+          <img id="topbarAvatar" src="" alt="Student Avatar" />
+          <div class="portal-user-meta">
+            <div id="topbarStudentName">Student Name</div>
+            <small id="topbarStudentRoll">Roll No.</small>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="portal-shell">
+      <aside class="portal-sidebar" id="portalSidebar">
+        <a href="student-portal.html" class="sidebar-link">Dashboard</a>
+        <a href="profile.html" class="sidebar-link">My Profile</a>
+        <a href="courses.html" class="sidebar-link active">My Courses</a>
+        <a href="#marks-calculator" class="sidebar-link">My Marks</a>
+        <a href="results.html" class="sidebar-link">My Results</a>
+        <a href="student-portal.html#recent-notices" class="sidebar-link">Notice Board</a>
+        <a href="index.html" class="sidebar-link">College Website</a>
+        <button type="button" id="logoutBtn" class="sidebar-link" style="color: #DC2626;">Logout</button>
+      </aside>
+
+      <main class="portal-main">
+        <div class="portal-header-row">
+          <div>
+            <h2 id="coursesHeading">My Courses (Semester 3)</h2>
+            <p class="portal-subtitle">Engineering subjects, credits, and marks breakdown.</p>
+          </div>
+
+          <div>
+            <label for="semesterSelect" style="font-size: 13px; font-weight: 600; margin-right: 6px;">Semester:</label>
+            <select id="semesterSelect" class="form-control" style="display: inline-block; width: auto;">
+              <option value="3">Semester 3</option>
+              <option value="2">Semester 2</option>
+              <option value="1">Semester 1</option>
+            </select>
+          </div>
+        </div>
+
+        <section class="card" style="margin-bottom: 26px;">
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>S.No.</th>
+                  <th>Course Code</th>
+                  <th>Course Name</th>
+                  <th>Credits</th>
+                  <th>Internal Marks</th>
+                  <th>External Marks</th>
+                  <th>Total Marks</th>
+                </tr>
+              </thead>
+              <tbody id="coursesTableBody"></tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="3">Total</td>
+                  <td id="totalCreditsCell">0</td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td id="totalMarksCell" style="color: var(--primary-teal);">0</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+        <section id="marks-calculator" class="card">
+          <h3 style="margin-bottom: 6px;">Student Marks Calculator</h3>
+          <p style="margin-bottom: 16px;">
+            Enter marks (0&ndash;100) for five subjects to calculate total marks, percentage, and grade.
+          </p>
+
+          <form id="marksCalculatorForm" novalidate>
+            <div class="calculator-grid">
+              <div class="form-group">
+                <label for="sub1">Subject 1</label>
+                <input type="number" id="sub1" class="form-control" min="0" max="100" placeholder="0 - 100" />
+              </div>
+              <div class="form-group">
+                <label for="sub2">Subject 2</label>
+                <input type="number" id="sub2" class="form-control" min="0" max="100" placeholder="0 - 100" />
+              </div>
+              <div class="form-group">
+                <label for="sub3">Subject 3</label>
+                <input type="number" id="sub3" class="form-control" min="0" max="100" placeholder="0 - 100" />
+              </div>
+              <div class="form-group">
+                <label for="sub4">Subject 4</label>
+                <input type="number" id="sub4" class="form-control" min="0" max="100" placeholder="0 - 100" />
+              </div>
+              <div class="form-group">
+                <label for="sub5">Subject 5</label>
+                <input type="number" id="sub5" class="form-control" min="0" max="100" placeholder="0 - 100" />
+              </div>
+            </div>
+
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-primary">Calculate Result</button>
+              <button type="reset" id="resetCalcBtn" class="btn btn-secondary">Clear</button>
+            </div>
+          </form>
+
+          <div id="calculatorResult" class="alert hidden" style="margin-top: 16px;"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/portal.js"></script>
+    <script src="js/calculator.js"></script>
+  </body>
+</html>

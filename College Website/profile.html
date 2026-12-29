@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1200" />
+    <title>GCET Jammu | My Profile</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="portal-topbar">
+      <div class="portal-topbar-left">
+        <button type="button" id="portalMenuToggle" class="portal-menu-toggle" aria-label="Toggle Sidebar">&#9776;</button>
+        <img src="https://gcetj.ac.in/logo.jpg" alt="GCET Jammu Logo" />
+        <div>
+          <div class="portal-brand-title">GCET Jammu</div>
+          <div class="portal-brand-sub">Student Portal</div>
+        </div>
+      </div>
+
+      <div class="portal-topbar-right">
+        <button type="button" id="themeToggleBtn" class="theme-toggle-btn">Dark Mode</button>
+        <div class="portal-user-pill">
+          <img id="topbarAvatar" src="" alt="Student Avatar" />
+          <div class="portal-user-meta">
+            <div id="topbarStudentName">Student Name</div>
+            <small id="topbarStudentRoll">Roll No.</small>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="portal-shell">
+      <aside class="portal-sidebar" id="portalSidebar">
+        <a href="student-portal.html" class="sidebar-link">Dashboard</a>
+        <a href="profile.html" class="sidebar-link active">My Profile</a>
+        <a href="courses.html" class="sidebar-link">My Courses</a>
+        <a href="courses.html#marks-calculator" class="sidebar-link">My Marks</a>
+        <a href="results.html" class="sidebar-link">My Results</a>
+        <a href="student-portal.html#recent-notices" class="sidebar-link">Notice Board</a>
+        <a href="index.html" class="sidebar-link">College Website</a>
+        <button type="button" id="logoutBtn" class="sidebar-link" style="color: #DC2626;">Logout</button>
+      </aside>
+
+      <main class="portal-main">
+        <div class="portal-header-row">
+          <h2>My Profile</h2>
+          <button type="button" id="editProfileBtn" class="btn btn-primary">Edit Profile</button>
+        </div>
+
+        <div id="profileStatusMsg" class="alert hidden"></div>
+
+        <div class="profile-grid">
+          <div class="card profile-photo-card">
+            <img id="profilePhoto" src="" alt="Student Photograph" />
+            <h3 id="profileCardName">Student Name</h3>
+            <p id="profileCardRoll" style="color: var(--primary-teal); font-weight: 600;"></p>
+            <p id="profileCardBranch" style="font-size: 13px; margin-bottom: 14px;"></p>
+            <input type="file" id="photoFileInput" accept="image/*" class="hidden" />
+            <button type="button" id="uploadPhotoDemoBtn" class="btn btn-secondary btn-full">
+              Upload Photo
+            </button>
+          </div>
+
+          <div class="card">
+            <table class="info-table">
+              <tbody>
+                <tr><td>Full Name</td><td id="profFullName">-</td></tr>
+                <tr><td>Roll Number</td><td id="profRoll">-</td></tr>
+                <tr><td>Branch</td><td id="profBranch">-</td></tr>
+                <tr><td>Semester</td><td id="profSemester">-</td></tr>
+                <tr><td>Date of Birth</td><td id="profDob">-</td></tr>
+                <tr><td>Email</td><td id="profEmail">-</td></tr>
+                <tr><td>Phone</td><td id="profPhone">-</td></tr>
+                <tr><td>Address</td><td id="profAddress">-</td></tr>
+                <tr><td>Date of Admission</td><td id="profAdmission">-</td></tr>
+                <tr><td>Blood Group</td><td id="profBlood">-</td></tr>
+              </tbody>
+            </table>
+
+            <form id="editProfileForm" class="hidden" style="margin-top: 20px; border-top: 1px solid var(--border-color); padding-top: 18px;">
+              <h3 style="margin-bottom: 12px;">Edit Student Profile</h3>
+              <div class="cards-grid-2">
+                <div class="form-group">
+                  <label for="editName">Full Name</label>
+                  <input type="text" id="editName" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="editRoll">Roll Number</label>
+                  <input type="text" id="editRoll" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="editBranch">Branch</label>
+                  <input type="text" id="editBranch" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="editSemester">Semester</label>
+                  <input type="text" id="editSemester" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="editDob">Date of Birth</label>
+                  <input type="text" id="editDob" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="editBlood">Blood Group</label>
+                  <input type="text" id="editBlood" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="editEmail">Email</label>
+                  <input type="email" id="editEmail" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label for="editPhone">Phone</label>
+                  <input type="tel" id="editPhone" class="form-control" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="editAddress">Address</label>
+                <input type="text" id="editAddress" class="form-control" required />
+              </div>
+              <div class="form-buttons">
+                <button type="submit" class="btn btn-primary">Save Changes</button>
+                <button type="button" id="cancelEditProfileBtn" class="btn btn-secondary">Cancel</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/portal.js"></script>
+  </body>
+</html>
